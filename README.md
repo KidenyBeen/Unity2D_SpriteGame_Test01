@@ -13,6 +13,8 @@
 - **공격 판정** — 애니메이션 이벤트로 검을 휘두르는 구간에만 `breakEnemy`를 켰습니다. [PlayerCollision](Assets/Scriptes/PlayerCollision.cs)이 적과 충돌할 때 이 값을 확인하고 공격 처리 후 다시 끕니다.
 - **연속 스크롤** — [MapMove](Assets/Scriptes/MapMove.cs)가 맵과 자식 오브젝트를 함께 왼쪽으로 이동시킵니다. 다음 구간의 적과 장애물은 미리 지정한 후보 위치에서 무작위로 배치합니다.
 
+[2D 액션 러너 시연 영상 보기 (YouTube)](https://youtu.be/XhFUi4H9kOo)
+
 ## 트러블슈팅 | 복제한 맵이 다시 복제되는 문제
 
 처음에는 각 맵이 다음에 생성할 맵 목록을 들고 있었습니다. 자기 자신을 참조한 맵이 생성되면서 원본 대신 실행 중인 복제본을 다시 복제해 이름에 `(Clone)(Clone)`이 붙고 이전 구성이 중첩됐습니다.
